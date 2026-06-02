@@ -1,4 +1,4 @@
-# LLM Generative Behavior
+# LLM Generative Behavior Analysis
 
 A controlled study of a local large language model, looking at how sampling
 settings shape output diversity and the creativity-vs-coherence tradeoff.
